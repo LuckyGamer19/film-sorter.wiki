@@ -4,6 +4,10 @@ koden har noter:
 tjekker om det er godkendt og mere:
 
 
+
+
+
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
